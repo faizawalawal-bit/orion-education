@@ -58,11 +58,13 @@ body.dark-mode {
 }
 
     body.dark-mode .glass-card {
-  background: rgba(27, 53, 84, 0.38);
-  border: 1px solid rgba(192, 230, 253, 0.35);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
-  box-shadow: 0 8px 32px rgba(0, 15, 34, 0.2);
+  background: rgba(27, 53, 84, 0.18);
+  border: 1px solid rgba(192, 230, 253, 0.28);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  box-shadow:
+    0 8px 32px rgba(0, 15, 34, 0.18),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22);
 }
 
     body.dark-mode .brand h1,
