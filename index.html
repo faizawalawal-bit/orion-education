@@ -1,87 +1,119 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ORION - Platform pendidikan digital gratis untuk pelajar Indonesia.">
-    <title>ORION — Explore. Learn. Evolve.</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eadcf7">
+  <title>ORION — Learning Dashboard</title>
+  <meta name="description" content="ORION - Open Education Platform">
+
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-    <header class="navbar">
-        <a href="#" class="logo">ORION<span>.</span></a>
+  <main class="dashboard">
 
-        <nav>
-            <a href="#home">Beranda</a>
-            <a href="#features">Fitur</a>
-            <a href="#about">Tentang</a>
-        </nav>
-
-        <a href="#features" class="nav-button">Mulai Belajar</a>
+    <header class="topbar">
+      <div class="brand">
+        <h1>ORION<span>.</span></h1>
+        <p>Explore. Learn. Evolve.</p>
+      </div>
+      <button class="theme-button" id="themeToggle">☾ Mode</button>
     </header>
 
-    <main>
-        <section class="hero" id="home">
-            <p class="tagline">✦ OPEN EDUCATION PLATFORM</p>
+    <section class="stats-grid">
+      <article class="glass-card stat-card">
+        <p>Countdown</p>
+        <h2>130 Hari</h2>
+      </article>
+      <article class="glass-card stat-card">
+        <p>Study Streak</p>
+        <h2>🔥 0</h2>
+      </article>
+      <article class="glass-card stat-card">
+        <p>Total XP</p>
+        <h2>⚡ 0</h2>
+      </article>
+    </section>
 
-            <h1>
-                Explore.<br>
-                Learn.<br>
-                <span>Evolve.</span>
-            </h1>
+    <section class="glass-card level-card">
+      <p>LEVEL 1 · PEMULA</p>
+      <div class="level-info">
+        <h2>Knowledge Explorer</h2>
+        <span>0 / 1.000 XP</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill"></div>
+      </div>
+    </section>
 
-            <p class="description">
-                Temukan pengalaman belajar yang lebih mudah,
-                gratis, dan terbuka untuk semua pelajar Indonesia.
-            </p>
+    <section class="glass-card goals-card" id="goals">
+      <p class="section-label">LEARNING GOALS</p>
+      <h2>Target Belajarmu</h2>
+      <p>Bangun kebiasaan belajar sedikit demi sedikit.</p>
+      <div class="goal-stats">
+        <div>
+          <span>Target harian</span>
+          <h3>3 Aktivitas</h3>
+        </div>
+        <div>
+          <span>Selesai</span>
+          <h3>0 / 3</h3>
+        </div>
+      </div>
+    </section>
 
-            <a href="#features" class="primary-button">
-                Jelajahi ORION →
-            </a>
-        </section>
+    <section class="glass-card quiz-card" id="quiz">
+      <p class="section-label">RIWAYAT LATIHAN</p>
+      <h2>Quiz History</h2>
+      <p>Belum ada riwayat latihan.</p>
+      <div class="chart-placeholder">
+        Grafik progres belajar akan muncul di sini.
+      </div>
+    </section>
 
-        <section class="features" id="features">
-            <h2>Jelajahi ORION</h2>
-            <p>Ruang belajar digital untuk masa depanmu.</p>
+    <section class="glass-card daily-card">
+      <h2>Target Hari Ini</h2>
+      <p>0 dari 3 aktivitas selesai</p>
+      <div class="progress-track">
+        <div class="progress-fill"></div>
+      </div>
+      <div class="activity-list">
+        <p>○ Belajar Matematika</p>
+        <p>○ Latihan Biologi</p>
+        <p>○ Review Bahasa Inggris</p>
+      </div>
+    </section>
 
-            <div class="feature-grid">
-                <article class="feature-card">
-                    <h3>📚 Learning Center</h3>
-                    <p>Materi pembelajaran berbagai mata pelajaran.</p>
-                </article>
+    <section class="glass-card flashcard-card" id="flashcards">
+      <p class="section-label">FLASHCARDS</p>
+      <h2>Belajar dengan Flashcard</h2>
+      <p>Ulangi materi dan perkuat ingatanmu.</p>
+      <button>Buka Flashcard →</button>
+    </section>
 
-                <article class="feature-card">
-                    <h3>📝 Question Bank</h3>
-                    <p>Latihan soal untuk menguji pemahamanmu.</p>
-                </article>
+    <section class="glass-card calendar-card">
+      <h2>Aktivitas Belajar</h2>
+      <div id="calendar"></div>
+    </section>
 
-                <article class="feature-card">
-                    <h3>🎯 Smart Practice</h3>
-                    <p>Latihan interaktif dan evaluasi belajar.</p>
-                </article>
+    <section class="glass-card analytics-card" id="analytics">
+      <p class="section-label">LEARNING ANALYTICS</p>
+      <h2>Waktu Belajar</h2>
+      <h3>0 jam 0 menit</h3>
+      <p>Statistik aktivitas belajarmu akan ditampilkan di sini.</p>
+    </section>
 
-                <article class="feature-card">
-                    <h3>📖 Digital Library</h3>
-                    <p>Sumber belajar dan referensi pendidikan.</p>
-                </article>
-            </div>
-        </section>
+  </main>
 
-        <section class="about" id="about">
-            <h2>Tentang ORION</h2>
-            <p>
-                ORION adalah proyek open source yang bertujuan
-                memperluas akses pendidikan melalui teknologi
-                dan kolaborasi komunitas.
-            </p>
-        </section>
-    </main>
+  <nav class="floating-nav">
+    <a href="#" class="active">⌂<span>Home</span></a>
+    <a href="#goals">◷<span>Timer</span></a>
+    <a href="#quiz">▥<span>Scores</span></a>
+    <a href="#flashcards">▤<span>Flash</span></a>
+    <a href="#analytics">✧<span>AI Tutor</span></a>
+  </nav>
 
-    <footer>
-        <p>© 2026 ORION. Explore. Learn. Evolve.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="./script.js"></script>
 </body>
 </html>
