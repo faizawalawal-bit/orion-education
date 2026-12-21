@@ -44,14 +44,17 @@ document.addEventListener("DOMContentLoaded", () => {
   const darkStyles = document.createElement("style");
 
   darkStyles.textContent = `
-    body.dark-mode {
-      --text: #f5edff;
-      --muted: #d1c4df;
-      background:
-  radial-gradient(circle at 10% 10%, #3f6593, transparent 45%),
-  radial-gradient(circle at 90% 30%, #80aad3, transparent 50%),
-  linear-gradient(135deg, #000f22, #1b3554, #3f6593);
-color: #c0e6fd;
+    
+body.dark-mode {
+  --text: #c0e6fd;
+  --muted: #80aad3;
+
+  background:
+    radial-gradient(circle at 10% 10%, #3f6593, transparent 40%),
+    radial-gradient(circle at 90% 30%, #1b3554, transparent 45%),
+    linear-gradient(135deg, #000f22, #1b3554);
+  color: #c0e6fd;
+}
 
     body.dark-mode .glass-card {
       background: rgba(27, 53, 84, 0.42);
