@@ -402,6 +402,87 @@ body::after {
     gap: 7px;
   }
 
+/* ORION — ARCTIC BLUE THEME */
+
+:root {
+  --ice-blue: #c0e6fd;
+  --sky-blue: #80aad3;
+  --steel-blue: #5b86b6;
+  --ocean-blue: #3f6593;
+  --deep-navy: #1b3554;
+  --midnight: #000f22;
+
+  --glass-bg: rgba(192,230,253,.22);
+  --glass-border: rgba(255,255,255,.58);
+  --text-main: #1b3554;
+}
+
+body {
+  color: var(--deep-navy);
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(192,230,253,.95),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(91,134,182,.45),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #000f22,
+      #3f6593,
+      #80aad3,
+      #c0e6fd
+    );
+  background-attachment: fixed;
+}
+
+.glass-card,
+.stat-card {
+  background: rgba(192,230,253,.24);
+  border: 1px solid rgba(255,255,255,.65);
+  backdrop-filter: blur(28px) saturate(170%);
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+  box-shadow:
+    0 12px 35px rgba(0,15,34,.14),
+    inset 0 1px 2px rgba(255,255,255,.8);
+}
+
+.section-label {
+  color: var(--ocean-blue);
+}
+
+.stat-card h2 {
+  color: var(--ocean-blue);
+}
+
+.floating-nav {
+  background: rgba(192,230,253,.32);
+  border: 1px solid rgba(255,255,255,.75);
+  backdrop-filter: blur(32px) saturate(180%);
+  -webkit-backdrop-filter: blur(32px) saturate(180%);
+}
+
+.floating-nav a {
+  color: var(--deep-navy);
+}
+
+.floating-nav a.active {
+  background: rgba(255,255,255,.65);
+  color: var(--ocean-blue);
+}
+
+.flashcard-card button,
+.theme-button {
+  background: rgba(192,230,253,.4);
+  color: var(--deep-navy);
+  border: 1px solid white;
+}
+
+
   .stat-card h2 {
     font-size: 15px;
   }
