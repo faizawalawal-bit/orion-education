@@ -1,0 +1,412 @@
+
+/* =================================
+   ORION — CRYSTAL GLASS DESIGN
+================================= */
+
+:root {
+  --glass-opacity: 0.22;
+  --glass-blur: 24px;
+  --glass-radius: 26px;
+
+  --pink: #f58fc5;
+  --purple: #a98ae8;
+  --white: #ffffff;
+  --text: #39294c;
+  --muted: #786985;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text);
+
+  background:
+    radial-gradient(circle at 10% 10%, #ffc9e8, transparent 35%),
+    radial-gradient(circle at 90% 30%, #c8b5ff, transparent 40%),
+    radial-gradient(circle at 50% 90%, #bcecff, transparent 40%),
+    linear-gradient(135deg, #f7d9ee, #d8d0ff, #e4f3ff);
+
+  background-attachment: fixed;
+}
+
+/* BACKGROUND LIGHT EFFECT */
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: -1;
+}
+
+body::before {
+  background: #ff80c5;
+  top: 10%;
+  left: -100px;
+}
+
+body::after {
+  background: #9c8bff;
+  right: -100px;
+  bottom: 5%;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  width: min(100% - 32px, 850px);
+  margin: auto;
+  padding: 32px 0 120px;
+}
+
+.dashboard section {
+  margin-top: 22px;
+}
+
+/* HEADER */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.brand h1 {
+  font-size: 30px;
+  letter-spacing: -1.5px;
+  color: #49305f;
+}
+
+.brand h1 span {
+  color: #ec65aa;
+}
+
+.brand p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.theme-button {
+  border: 1px solid #ffffff99;
+  background: #ffffff55;
+  color: var(--text);
+  padding: 10px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* CLEAR GLASS */
+
+.glass-card {
+  position: relative;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, var(--glass-opacity));
+
+  backdrop-filter:
+    blur(var(--glass-blur))
+    saturate(180%);
+
+  -webkit-backdrop-filter:
+    blur(var(--glass-blur))
+    saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+
+  border-radius: var(--glass-radius);
+
+  box-shadow:
+    0 12px 35px rgba(85, 50, 115, 0.10),
+    inset 0 1px 2px rgba(255, 255, 255, 0.85);
+
+  padding: 22px;
+}
+
+/* GLASS REFLECTION */
+
+.glass-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 35%;
+  pointer-events: none;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.28),
+    transparent
+  );
+}
+
+/* STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stat-card {
+  padding: 18px 12px;
+}
+
+.stat-card p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.stat-card h2 {
+  font-size: 19px;
+  margin-top: 8px;
+}
+
+/* LEVEL CARD */
+
+.level-card {
+  background: linear-gradient(
+    120deg,
+    rgba(255, 142, 194, 0.65),
+    rgba(176, 145, 245, 0.6)
+  );
+  color: white;
+}
+
+.level-card p {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.level-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.level-info h2 {
+  font-size: 19px;
+}
+
+.level-info span {
+  font-size: 12px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #ffffff55;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: white;
+  border-radius: inherit;
+}
+
+/* SECTION TITLES */
+
+.glass-card h2 {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.glass-card > p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.section-label {
+  font-size: 10px !important;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #a46bb3 !important;
+}
+
+/* GOALS */
+
+.goal-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.goal-stats div {
+  background: #ffffff40;
+  border: 1px solid #ffffff70;
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.goal-stats span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.goal-stats h3 {
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+/* QUIZ */
+
+.chart-placeholder {
+  margin-top: 18px;
+  min-height: 110px;
+  display: grid;
+  place-items: center;
+  background: #ffffff35;
+  border-radius: 18px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  padding: 15px;
+}
+
+/* DAILY ACTIVITY */
+
+.daily-card .progress-track {
+  margin: 16px 0;
+}
+
+.activity-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.activity-list p {
+  font-size: 13px;
+}
+
+/* FLASHCARD */
+
+.flashcard-card button {
+  margin-top: 18px;
+  padding: 12px 20px;
+  border: 1px solid #ffffff99;
+  background: #ffffff55;
+  color: var(--text);
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* CALENDAR */
+
+#calendar {
+  margin-top: 16px;
+  min-height: 100px;
+  border-radius: 18px;
+  background: #ffffff35;
+}
+
+/* ANALYTICS */
+
+.analytics-card h3 {
+  font-size: 28px;
+  margin: 14px 0;
+}
+
+/* FLOATING NAVIGATION */
+
+.floating-nav {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: min(94%, 540px);
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 12px 8px;
+
+  background: rgba(255, 255, 255, 0.28);
+
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+
+  border-radius: 30px;
+
+  box-shadow:
+    0 10px 35px #644b7725,
+    inset 0 1px 2px #ffffffcc;
+
+  z-index: 100;
+}
+
+.floating-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  text-decoration: none;
+  color: #796788;
+  font-size: 20px;
+}
+
+.floating-nav a span {
+  font-size: 9px;
+}
+
+.floating-nav a.active {
+  color: #e34b9b;
+}
+
+/* RESPONSIVE */
+
+@media (min-width: 700px) {
+  .stats-grid {
+    gap: 20px;
+  }
+
+  .dashboard {
+    padding-top: 45px;
+  }
+
+  .glass-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+  .stats-grid {
+    gap: 7px;
+  }
+
+  .stat-card h2 {
+    font-size: 15px;
+  }
+
+  .glass-card {
+    padding: 17px;
+  }
+}
