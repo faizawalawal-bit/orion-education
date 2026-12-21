@@ -150,8 +150,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  const savedTheme = localStorage.getItem("orion-theme");
-  applyTheme(savedTheme === "dark");
+  
+const savedTheme = localStorage.getItem("orion-theme-v2");
+applyTheme(savedTheme !== "light");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
