@@ -58,9 +58,12 @@ body.dark-mode {
 }
 
     body.dark-mode .glass-card {
-      background: rgba(27, 53, 84, 0.42);
-      border-color: rgba(255,255,255,0.25);
-    }
+  background: rgba(27, 53, 84, 0.38);
+  border: 1px solid rgba(192, 230, 253, 0.35);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  box-shadow: 0 8px 32px rgba(0, 15, 34, 0.2);
+}
 
     body.dark-mode .brand h1,
     body.dark-mode .theme-button {
