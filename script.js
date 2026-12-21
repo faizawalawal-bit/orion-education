@@ -43,16 +43,17 @@ document.addEventListener("DOMContentLoaded", () => {
   // DARK MODE
   const darkStyles = document.createElement("style");
 
-  darkStyles.textContent = `
-    
+  darkStyles.textContent = `    
+body.dark-mode {
 body.dark-mode {
   --text: #c0e6fd;
   --muted: #80aad3;
 
   background:
-    radial-gradient(circle at 10% 10%, #3f6593, transparent 40%),
-    radial-gradient(circle at 90% 30%, #1b3554, transparent 45%),
-    linear-gradient(135deg, #000f22, #1b3554);
+    radial-gradient(circle at 10% 10%, #3f6593 0%, transparent 35%),
+    radial-gradient(circle at 90% 30%, #5b86b6 0%, transparent 35%),
+    linear-gradient(135deg, #000f22, #1b3554, #3f6593);
+
   color: #c0e6fd;
 }
 
