@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     body.dark-mode .glass-card {
-      background: rgba(35, 27, 55, 0.38);
+      background: rgba(27, 53, 84, 0.42);
       border-color: rgba(255,255,255,0.25);
     }
 
@@ -66,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     body.dark-mode .theme-button,
     body.dark-mode .floating-nav {
-      background: rgba(35, 27, 55, 0.55);
+      background: rgba(0, 15, 34, 0.65);
       color: #ffffff;
     }
 
