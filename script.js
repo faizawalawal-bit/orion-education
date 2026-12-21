@@ -48,11 +48,10 @@ document.addEventListener("DOMContentLoaded", () => {
       --text: #f5edff;
       --muted: #d1c4df;
       background:
-        radial-gradient(circle at 10% 10%, #58365f, transparent 40%),
-        radial-gradient(circle at 90% 30%, #29245f, transparent 45%),
-        linear-gradient(135deg, #171326, #24203d);
-      color: #f5edff;
-    }
+  radial-gradient(circle at 10% 10%, #3f6593, transparent 45%),
+  radial-gradient(circle at 90% 30%, #80aad3, transparent 50%),
+  linear-gradient(135deg, #000f22, #1b3554, #3f6593);
+color: #c0e6fd;
 
     body.dark-mode .glass-card {
       background: rgba(27, 53, 84, 0.42);
